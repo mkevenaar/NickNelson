@@ -34,7 +34,7 @@
     "dotenv": "18.0.10",
     "mongoose": "9.13.2",
     "topgg-autoposter": "2.0.2",
-    "yargs": "18.2.0"
+    "yargs": "18.2.1"
   },
   "devDependencies": {
     "all-contributors-cli": "6.26.1",
