@@ -848,7 +848,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mongodb-js/saslprep@npm:^1.4.11, @mongodb-js/saslprep@npm:^1.5.0":
+"@mongodb-js/saslprep@npm:^1.5.0":
   version: 1.6.5
   resolution: "@mongodb-js/saslprep@npm:1.6.5"
   dependencies:
@@ -1718,7 +1718,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"bson@npm:^7.2.0, bson@npm:^7.3.2":
+"bson@npm:^7.3.2, bson@npm:^7.3.4":
   version: 7.3.4
   resolution: "bson@npm:7.3.4"
   checksum: 10c0/8bef34eec1892ca7e5d59c1c44cd807acdc42f5933ff93c47d8f3e3cfb822aeda86c73e01975599934029e06d7393ffb38bea8ed2683920f1c0cad6a5ccaa282
@@ -3267,7 +3267,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mongodb-connection-string-url@npm:^7.0.1, mongodb-connection-string-url@npm:^7.0.2":
+"mongodb-connection-string-url@npm:^7.0.2":
   version: 7.0.3
   resolution: "mongodb-connection-string-url@npm:7.0.3"
   dependencies:
@@ -3277,9 +3277,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mongodb-memory-server-core@npm:11.5.0":
-  version: 11.5.0
-  resolution: "mongodb-memory-server-core@npm:11.5.0"
+"mongodb-memory-server-core@npm:12.0.0":
+  version: 12.0.0
+  resolution: "mongodb-memory-server-core@npm:12.0.0"
   dependencies:
     async-mutex: "npm:^0.5.0"
     camelcase: "npm:^6.3.0"
@@ -3287,33 +3287,33 @@ __metadata:
     find-cache-dir: "npm:^3.3.2"
     follow-redirects: "npm:^1.16.3"
     https-proxy-agent: "npm:^7.0.6"
-    mongodb: "npm:~7.5.0"
+    mongodb: "npm:^7.9.0"
     new-find-package-json: "npm:^2.0.0"
     semver: "npm:^7.8.5"
     tar-stream: "npm:^3.2.1"
     tslib: "npm:^2.9.1"
     yauzl: "npm:^3.4.0"
-  checksum: 10c0/4ccfc727b46497125a620c993bef9ef516763422906b078f8874df813e3a1d4d06bed7fc9824c5cff1732213ef0c8441cc0d45de65dd73873faee3cd703737fd
+  checksum: 10c0/4535cb8a99c09522cf710a7afc86dab50998f8b23146a55fe3a3677d72796485eb53de6ccf41d7b9d977eda5e09ff0402229b78dd4e9895ae99534a04e50b8ef
   languageName: node
   linkType: hard
 
-"mongodb-memory-server@npm:11.5.0":
-  version: 11.5.0
-  resolution: "mongodb-memory-server@npm:11.5.0"
+"mongodb-memory-server@npm:12.0.0":
+  version: 12.0.0
+  resolution: "mongodb-memory-server@npm:12.0.0"
   dependencies:
-    mongodb-memory-server-core: "npm:11.5.0"
+    mongodb-memory-server-core: "npm:12.0.0"
     tslib: "npm:^2.9.1"
-  checksum: 10c0/c268085074c429dd26eda543c2e503bd2de1613ad2e1ff1c04003144a7008a40c05e4a82fa956ae097b095fd260bdd2e6ab4435328d4a43fe60f241b73b73124
+  checksum: 10c0/625ca33917c770a4ea9918a53c210f8a94f194774ed8f7c7a94f6f76362bc0398aae776f749c5353668160d2ec5ed218a02b16c4849bb8a8dd367ee025135bef
   languageName: node
   linkType: hard
 
-"mongodb@npm:~7.5.0":
-  version: 7.5.0
-  resolution: "mongodb@npm:7.5.0"
+"mongodb@npm:^7.9.0":
+  version: 7.10.0
+  resolution: "mongodb@npm:7.10.0"
   dependencies:
-    "@mongodb-js/saslprep": "npm:^1.4.11"
-    bson: "npm:^7.2.0"
-    mongodb-connection-string-url: "npm:^7.0.1"
+    "@mongodb-js/saslprep": "npm:^1.5.0"
+    bson: "npm:^7.3.4"
+    mongodb-connection-string-url: "npm:^7.0.2"
   peerDependencies:
     "@aws-sdk/credential-providers": ^3.806.0
     "@mongodb-js/zstd": ^7.0.0
@@ -3337,7 +3337,7 @@ __metadata:
       optional: true
     socks:
       optional: true
-  checksum: 10c0/468db2b24fa3e497d6212bc3073c008b46ebffdace1197be5982c976d61e962e85727ac4443c6c8b59a9baed10d14ed589b6ea9234e87727469d7a19e82f9cd0
+  checksum: 10c0/8095acb7ffa15c3a1046544d9f224c97a0e62cad3ae54e0f7ea563e428b7b0d21a04e40554b76a1e3b36388d9f94b0085be946faef62feab6d61db0cf876661b
   languageName: node
   linkType: hard
 
@@ -3454,7 +3454,7 @@ __metadata:
     dotenv: "npm:18.0.10"
     jest: "npm:30.5.2"
     jest-util: "npm:30.5.1"
-    mongodb-memory-server: "npm:11.5.0"
+    mongodb-memory-server: "npm:12.0.0"
     mongoose: "npm:9.13.4"
     nodemon: "npm:3.1.14"
     prettier: "npm:3.10.2"
