@@ -3277,9 +3277,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mongodb-memory-server-core@npm:11.5.0":
-  version: 11.5.0
-  resolution: "mongodb-memory-server-core@npm:11.5.0"
+"mongodb-memory-server-core@npm:11.6.0":
+  version: 11.6.0
+  resolution: "mongodb-memory-server-core@npm:11.6.0"
   dependencies:
     async-mutex: "npm:^0.5.0"
     camelcase: "npm:^6.3.0"
@@ -3293,17 +3293,17 @@ __metadata:
     tar-stream: "npm:^3.2.1"
     tslib: "npm:^2.9.1"
     yauzl: "npm:^3.4.0"
-  checksum: 10c0/4ccfc727b46497125a620c993bef9ef516763422906b078f8874df813e3a1d4d06bed7fc9824c5cff1732213ef0c8441cc0d45de65dd73873faee3cd703737fd
+  checksum: 10c0/d67b0bf8baf2cd336fafa6bb3b0bdf277e5c4892224d14ed81d7f9db1391ca78a6938fba32df6b430788fa097b6b03be5e2fc2cfabaa63924299adb5df6aa0fb
   languageName: node
   linkType: hard
 
-"mongodb-memory-server@npm:11.5.0":
-  version: 11.5.0
-  resolution: "mongodb-memory-server@npm:11.5.0"
+"mongodb-memory-server@npm:11.6.0":
+  version: 11.6.0
+  resolution: "mongodb-memory-server@npm:11.6.0"
   dependencies:
-    mongodb-memory-server-core: "npm:11.5.0"
+    mongodb-memory-server-core: "npm:11.6.0"
     tslib: "npm:^2.9.1"
-  checksum: 10c0/c268085074c429dd26eda543c2e503bd2de1613ad2e1ff1c04003144a7008a40c05e4a82fa956ae097b095fd260bdd2e6ab4435328d4a43fe60f241b73b73124
+  checksum: 10c0/c055269701a01337685146ad718697db46e0a7184ea7b80d315326bbff647477daede0f8ec417436d47cf21243867f59bc428d2fdbc386e41526a4fc93ea4509
   languageName: node
   linkType: hard
 
@@ -3454,7 +3454,7 @@ __metadata:
     dotenv: "npm:18.0.10"
     jest: "npm:30.5.2"
     jest-util: "npm:30.5.1"
-    mongodb-memory-server: "npm:11.5.0"
+    mongodb-memory-server: "npm:11.6.0"
     mongoose: "npm:9.13.6"
     nodemon: "npm:3.1.14"
     prettier: "npm:3.10.3"
