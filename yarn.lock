@@ -848,7 +848,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mongodb-js/saslprep@npm:^1.4.11, @mongodb-js/saslprep@npm:^1.5.0":
+"@mongodb-js/saslprep@npm:^1.5.0":
   version: 1.6.7
   resolution: "@mongodb-js/saslprep@npm:1.6.7"
   dependencies:
@@ -1718,7 +1718,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"bson@npm:^7.2.0, bson@npm:^7.3.2":
+"bson@npm:^7.3.2, bson@npm:^7.3.4":
   version: 7.4.0
   resolution: "bson@npm:7.4.0"
   checksum: 10c0/1e461b3e9e05d53f8266b316d2c9f6661425c2df32446f526470ad94ba603a6252192c9bb9e4b44395c441f26160b5b4e803f64d5e2b3e6de027cfd27d5d08ce
@@ -3267,7 +3267,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mongodb-connection-string-url@npm:^7.0.1, mongodb-connection-string-url@npm:^7.0.2":
+"mongodb-connection-string-url@npm:^7.0.2":
   version: 7.0.3
   resolution: "mongodb-connection-string-url@npm:7.0.3"
   dependencies:
@@ -3277,9 +3277,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mongodb-memory-server-core@npm:11.6.0":
-  version: 11.6.0
-  resolution: "mongodb-memory-server-core@npm:11.6.0"
+"mongodb-memory-server-core@npm:12.1.0":
+  version: 12.1.0
+  resolution: "mongodb-memory-server-core@npm:12.1.0"
   dependencies:
     async-mutex: "npm:^0.5.0"
     camelcase: "npm:^6.3.0"
@@ -3287,33 +3287,33 @@ __metadata:
     find-cache-dir: "npm:^3.3.2"
     follow-redirects: "npm:^1.16.3"
     https-proxy-agent: "npm:^7.0.6"
-    mongodb: "npm:~7.5.0"
+    mongodb: "npm:^7.9.0"
     new-find-package-json: "npm:^2.0.0"
-    semver: "npm:^7.8.5"
+    semver: "npm:^7.8.6"
     tar-stream: "npm:^3.2.1"
     tslib: "npm:^2.9.1"
     yauzl: "npm:^3.4.0"
-  checksum: 10c0/d67b0bf8baf2cd336fafa6bb3b0bdf277e5c4892224d14ed81d7f9db1391ca78a6938fba32df6b430788fa097b6b03be5e2fc2cfabaa63924299adb5df6aa0fb
+  checksum: 10c0/42e297411373f13d02226697774303849c16206318740ef77ae5394889b6fe9cb748e1e9bb12bb4b71c7b4f6c914e8d919d610914af5cbaa0ca6ef167ea35f82
   languageName: node
   linkType: hard
 
-"mongodb-memory-server@npm:11.6.0":
-  version: 11.6.0
-  resolution: "mongodb-memory-server@npm:11.6.0"
+"mongodb-memory-server@npm:12.1.0":
+  version: 12.1.0
+  resolution: "mongodb-memory-server@npm:12.1.0"
   dependencies:
-    mongodb-memory-server-core: "npm:11.6.0"
+    mongodb-memory-server-core: "npm:12.1.0"
     tslib: "npm:^2.9.1"
-  checksum: 10c0/c055269701a01337685146ad718697db46e0a7184ea7b80d315326bbff647477daede0f8ec417436d47cf21243867f59bc428d2fdbc386e41526a4fc93ea4509
+  checksum: 10c0/773296c05b9893164983269559bea2e411835baf3e596e17bbc72c19da9952d4c47ee92d25606ee298c352e3ba2a887633878c1887be16902fed7460d4d270cb
   languageName: node
   linkType: hard
 
-"mongodb@npm:~7.5.0":
-  version: 7.5.0
-  resolution: "mongodb@npm:7.5.0"
+"mongodb@npm:^7.9.0":
+  version: 7.10.1
+  resolution: "mongodb@npm:7.10.1"
   dependencies:
-    "@mongodb-js/saslprep": "npm:^1.4.11"
-    bson: "npm:^7.2.0"
-    mongodb-connection-string-url: "npm:^7.0.1"
+    "@mongodb-js/saslprep": "npm:^1.5.0"
+    bson: "npm:^7.3.4"
+    mongodb-connection-string-url: "npm:^7.0.2"
   peerDependencies:
     "@aws-sdk/credential-providers": ^3.806.0
     "@mongodb-js/zstd": ^7.0.0
@@ -3337,7 +3337,7 @@ __metadata:
       optional: true
     socks:
       optional: true
-  checksum: 10c0/468db2b24fa3e497d6212bc3073c008b46ebffdace1197be5982c976d61e962e85727ac4443c6c8b59a9baed10d14ed589b6ea9234e87727469d7a19e82f9cd0
+  checksum: 10c0/c337adea41e3d83913d3d2093bfb731bc7e03fb11f6ab12c8e2b1afa753e3be09aad1c1d178cf5c092f231ce20b91c19dfa07a3bdaf55d20e12f7d3fe2fd8eb4
   languageName: node
   linkType: hard
 
@@ -3454,7 +3454,7 @@ __metadata:
     dotenv: "npm:18.0.10"
     jest: "npm:30.5.2"
     jest-util: "npm:30.5.1"
-    mongodb-memory-server: "npm:11.6.0"
+    mongodb-memory-server: "npm:12.1.0"
     mongoose: "npm:9.13.6"
     nodemon: "npm:3.1.14"
     prettier: "npm:3.10.3"
@@ -3881,7 +3881,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"semver@npm:^7.3.5, semver@npm:^7.5.3, semver@npm:^7.5.4, semver@npm:^7.7.2, semver@npm:^7.8.5":
+"semver@npm:^7.3.5, semver@npm:^7.5.3, semver@npm:^7.5.4, semver@npm:^7.7.2, semver@npm:^7.8.6":
   version: 7.8.6
   resolution: "semver@npm:7.8.6"
   bin:
